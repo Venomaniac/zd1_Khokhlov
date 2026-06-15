@@ -1,0 +1,8 @@
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\bin\Debug\up_1_Khokhlov.exe.config
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\bin\Debug\up_1_Khokhlov.exe
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\bin\Debug\up_1_Khokhlov.pdb
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\obj\Debug\up_1_Khokhlov.csproj.AssemblyReference.cache
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\obj\Debug\up_1_Khokhlov.csproj.CoreCompileInputs.cache
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\obj\Debug\up_1_Khokhlov.exe
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\obj\Debug\up_1_Khokhlov.pdb
+C:\Users\rodio\OneDrive\Desktop\УП\up_1_Khokhlov\up_1_Khokhlov\obj\Debug\up_1_Khokhlov.exe.config
